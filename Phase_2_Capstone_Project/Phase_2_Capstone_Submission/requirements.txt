@@ -1,0 +1,10 @@
+# Versions below were used for the final run (Python 3.13). Jupyter is only needed to open the notebooks.
+pandas==3.0.5
+numpy==2.5.3
+scikit-learn==1.9.1
+scipy==1.18.1
+joblib==1.6.0
+matplotlib==3.11.2
+seaborn==0.13.2
+pytest==9.1.1
+# optional, for the notebooks: jupyter / nbconvert / ipykernel
